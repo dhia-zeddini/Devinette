@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu de Devinette</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">DevineLeNombre</div>
+        <ul class="nav-links">
+            <li><a href="#" id="link-game" class="active">Jeu</a></li>
+            <li><a href="#" id="link-rules">Règles</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section id="game-section" class="content-section">
+            <h1>Trouvez le juste nombre !</h1>
+            <p>Le nombre secret est compris entre 1 et 100.</p>
+            
+            <button id="btn-start" class="btn">Lancer le Jeu</button>
+
+            <div id="game-zone" class="hidden">
+                <div class="input-group">
+                    <input type="number" id="user-input" min="1" max="100" placeholder="Ex: 42">
+                    <button id="btn-validate" class="btn">Valider</button>
+                </div>
+                <div id="result-message"></div>
+                <div id="attempts-count" class="hidden"></div>
+            </div>
+        </section>
+
+        <section id="rules-section" class="content-section hidden">
+            <h1>Règles du Jeu</h1>
+            <div class="rules-card">
+                <ul>
+                    <li>Cliquez sur <strong>"Lancer le Jeu"</strong> pour générer un nombre aléatoire entre 1 et 100.</li>
+                    <li>Proposez un nombre dans la case prévue à cet effet.</li>
+                    <li>Le système vous guidera en vous disant si le nombre secret est <strong>plus grand</strong>, <strong>plus petit</strong> ou si vous avez trouvé la <strong>bonne réponse</strong>.</li>
+                    <li>Le compteur vous indique le nombre d'essais utilisés.</li>
+                    <li>Bonne chance !</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
